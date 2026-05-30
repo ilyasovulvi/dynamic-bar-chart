@@ -1,0 +1,24 @@
+.tooltip {
+  position: fixed;
+  background: #1e1e2e;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.78rem;
+  pointer-events: none;
+  z-index: 100;
+  color: var(--text);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  font-family: 'Space Mono', monospace;
+}
+
+.label {
+  color: var(--muted);
+  font-size: 0.68rem;
+  margin-bottom: 0.2rem;
+}
+
+.value {
+  font-size: 1rem;
+  font-weight: 700;
+}
